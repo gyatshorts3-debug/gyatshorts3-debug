@@ -1,4 +1,3 @@
-# Hey, I'm Gyatshorts 👋
 
 
 ## The Licky T universe
