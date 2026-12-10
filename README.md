@@ -7,7 +7,7 @@
 | [Who is Licky T?](https://licky-t-trust.vercel.app/who-is-licky-t) | Bio, lore and FAQ for the man, the myth, Greedy_T |
 | [Licky_T Trust Meter](https://licky-t-trust.vercel.app/) | Live tracker of how late he is. Late on 195 of 258 streams ([repo](https://github.com/gyatshorts3-debug/licky-T-trust)) |
 | [Make Licky_T Play MFR](https://mfr-petition.vercel.app/) | 437 days of broken promises ([repo](https://github.com/gyatshorts3-debug/Mfr-petition)) |
-| [The Licky_T Files](https://github.com/gyatshorts3-debug/lickt_T_FILES) | The classified report on the Zoink raid |
+| [The Licky_T Files](https://lickt-t-files.onrender.com/) | The classified report on the Zoink raid ([repo](https://lickt-t-files.onrender.com/)) |
 
 ## Who is Licky T?
 
