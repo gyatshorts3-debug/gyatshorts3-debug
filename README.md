@@ -4,6 +4,7 @@
 
 | Site | What it is |
 | --- | --- |
+| [Licky T Wiki](https://gyatshorts3-debug.github.io/licky-t/) | The full encyclopedia page |
 | [Who is Licky T?](https://licky-t-trust.vercel.app/who-is-licky-t) | Bio, lore and FAQ for the man, the myth, Greedy_T |
 | [Licky_T Trust Meter](https://licky-t-trust.vercel.app/) | Live tracker of how late he is. Late on 195 of 258 streams ([repo](https://github.com/gyatshorts3-debug/licky-T-trust)) |
 | [Make Licky_T Play MFR](https://mfr-petition.vercel.app/) | 437 days of broken promises ([repo](https://github.com/gyatshorts3-debug/Mfr-petition)) |
